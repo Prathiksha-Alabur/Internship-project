@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="green_700">#1B5E45</color>
+    <color name="green_600">#247A5A</color>
+    <color name="green_100">#DDEFE6</color>
+    <color name="ink">#17201B</color>
+    <color name="muted">#61706A</color>
+    <color name="paper">#FAFAF6</color>
+    <color name="sun">#F4B740</color>
+    <color name="clay">#B8653B</color>
+</resources>
